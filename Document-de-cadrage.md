@@ -1,7 +1,7 @@
 
 ## Problème abordé et besoin auquel on répond
 
-## Public ciblé et tâches possibles au travers du projet
+## Public cible et tâches qui devront faire partie du projet
 
 ## Sources de données choisies
 
