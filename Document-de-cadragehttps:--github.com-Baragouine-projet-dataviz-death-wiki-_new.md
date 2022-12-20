@@ -1,4 +1,3 @@
-# Document de cadrage
 
 ## Quel est le problème abordé / à quel besoin répondez vous ?
 
