@@ -1,5 +1,5 @@
 
-## Problème abordé et à quels besoins on répond
+## Problème abordé et à quel besoin on répond
 
 ## Public ciblé et tâches possibles au travers du projet
 
