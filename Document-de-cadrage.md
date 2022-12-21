@@ -25,7 +25,7 @@ Si jamais nous avons des imprévus liés aux données nous allons utilisés un o
 Voici trois projets liés au notre:
 * Un premier projet (de visualisations) qui s'apelle "Moteur de recherche des personnes décédées" (un exemple de visualisation: https://deces.matchid.io/search?view=agg&q=goerge), pour un nom donnée nous avons la visualisation de plusieurs caractéristique des personnes (mois de décès, département de naissance, date de décés, ...) avec différents types de diagrammes, ce projet semble intéréssant par rapport au notre car nous partageons des visualisations. Une amélioration de cet outil serait de l'étendre à tous les pays du monde.
 
-* Un deuxième projets (de visualisations) qui s'apelle "Nombre de décès quotidiens" (liens: https://www.insee.fr/fr/statistiques/4931039?sommaire=4487854), ce projets offre plusieurs visualisation sur le nombre de décès quotidiens, ce projet semble intéréssant par rapport au notre car nous souhaitons pour certaines de nos visualisations faire des visualisations similaire. Une amélioration serait d'offrir à l'utilisateur de voir plus de détails sur les visualisations.
+* Un deuxième projets (de visualisations) qui s'apelle "Nombre de décès quotidiens" (liens: https://www.insee.fr/fr/statistiques/4931039?sommaire=4487854), ce projets offre plusieurs visualisation sur le nombre de décès quotidiens en France, ce projet semble intéréssant par rapport au notre car nous souhaitons pour certaines de nos visualisations faire des visualisations similaire. Une amélioration serait d'offrir à l'utilisateur de voir plus de détails sur les visualisations.
 
 
 ## Organisation
