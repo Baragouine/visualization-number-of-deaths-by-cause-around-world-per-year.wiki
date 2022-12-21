@@ -8,6 +8,7 @@ L'outil est destiné au grand public, plus précisement il est destiné à toute
 Les tâches possibles:  
 * Visualiser l'évolution du nombre de décès ou du taux de mortalité d'un pays en fonction du temps avec la possibilité de faire une visualisation de l'évolution détaillés (du nombre de décès ou du taux de mortalité d'un pays en fonction du temps soit une courbe par cause de mortalité).
 * Comparer les pays par rapports au nombre de décès pour des causes données pour une année via une carte géographique coloré en fonction du nombre de mort (pour les causes séléctionnés).
+* Visualiser les correlations (relations) entre les causes de décès.
 
 ## Sources de données choisies
 
