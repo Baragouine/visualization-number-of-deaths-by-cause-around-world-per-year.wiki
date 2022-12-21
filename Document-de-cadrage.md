@@ -22,6 +22,9 @@ Si jamais nous avons des imprévus liés aux données nous allons utilisés un o
 
 ## Travaux important liés au projet
 
+Voici trois projets liés au notre:
+* Un premier projet (de visualisations) qui s'apelle "Moteur de recherche des personnes décédées" (un exemple de visualisation: https://deces.matchid.io/search?view=agg&q=goerge), pour un nom donnée nous avons la visualisation de plusieurs caractéristique des personnes (mois de décès, département de naissance, date de décés, ...) avec différents types de diagrammes, ce projet semble intéréssant par rapport au notre car nous partageons les mêmes visualisations.
+
 ## Organisation
 
 ## Scan des esquisses finales
