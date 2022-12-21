@@ -4,6 +4,12 @@ Le problème abordé est la visualisation des causes de décès dans le monde à
 
 ## Public cible et tâches qui seront possibles grâce au projet
 
+L'outil est destiné au grand public, plus précisement il est destiné à toute personne s'intéréssant à la mortalité dans le monde et qui sait lire un graphique simple.  
+Les tâches possibles:  
+* Visualiser l'évolution du nombre de décès ou du taux de mortalité d'un pays en fonction du temps.
+* Visualiser l'évolution détaillés du nombre de décés ou du taux de mortalité d'un pays en fonction du temps (une courbe par cause de mortalité).
+* Comparer les pays par rapports au nombre de décés pour des causes données pour une année via une carte géographique coloré en fonction du nombre de mort (pour les causes séléctionnés).
+
 ## Sources de données choisies
 
 ## Travaux important liés au projet
