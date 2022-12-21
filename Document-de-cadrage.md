@@ -1,4 +1,4 @@
-## Problème abordé et besoin auquel on répond
+## Problème abordé et besoin auquel nous répondons
 
 Le problème abordé est la visualisation des causes de décès dans le monde à travers le temps (de 1990 à 2019). En effet aujourd'hui le taux de mortalité dans le monde est en pleine croissance, nous aimerions donc proposer un outil qui permet de visualiser les pays, les causes, leurs évolutions afin d'aider à identifier les informations pertinentes pour l'utilisateur.
 
@@ -11,6 +11,12 @@ Les tâches possibles:
 * Visualiser les correlations (relations) entre les causes de décès.
 
 ## Sources de données choisies
+
+Nous avons identifiés deux sources de données:
+* "Cause des décès dans le monde (données historiques)" sur kaggle: Cette source de données contient les causes de décès dans le monde de 1990 à 2019, ce qui nous permet de répondre à une très grande partie de notre problématique malheureusement nous n'avons pas la taille de la population de chaque pays nous ne pouvons donc directement pas calculer la proportion de mort ou les statsistiques liés à l'âge.
+* "World Population 1960-2018" sur kaggle: Cette source de données donne la taille de la population de chaque pays du monde de 1960 à 2017, ce qui complète le dataset précédent, malheureusement les données de l'année 2019 nous manquent.
+Nous allons fusionner ses deux datasets.  
+Si jamais nous avons des imprévus liés aux données nous allons utilisés un outils comme openrefine ou python pour résoudre les problèmes liés aux données.
 
 ## Travaux important liés au projet
 
