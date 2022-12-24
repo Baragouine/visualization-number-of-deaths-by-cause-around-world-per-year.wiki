@@ -33,8 +33,8 @@ Voici trois projets liés au notre:
 * Les moyens de communication mis en place sont: Discord (appel vocal et chat).
 * Nous avons prévu de travailler 1 jour sur 3 de notre temps libre, les deux autres jours nous allons travailler nos deux autres projets.
 * Les rôles de chaque membre du groupe:
-  - Abdullatief Noauffal: Lead developer, rédaction (intervient partout)
-  - El-Azouzi Mohamed: Design (intervient partout)
+  - Abdullatief Noauffal: Lead developer (intervient partout)
+  - El-Azouzi Mohamed: Rédaction, Design (intervient partout)
   - Korichi Ilyes: IHM, pré-traitement (intervient partout)
   - Said Raoufdine: Chef de groupe (intervient partout)
 
