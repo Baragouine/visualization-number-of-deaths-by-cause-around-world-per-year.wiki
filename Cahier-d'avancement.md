@@ -15,7 +15,7 @@
   - Sheet 5:
 ![Sheet 5](https://static.observableusercontent.com/files/0f5c5abbdab1fa616f9a4074a81ef584b1089e1c64ae4e9d39421b6b5dd6dc5bc69bf4e03365ca6992729c25ec35e2b5c28edfe063b2f6201606d17795e98a07)
 * Chargement des données et visualisation rapide sous D3.
-  - liens: https://observablehq.com/d/f522a6762ec0ffa9
+  - notebook observable: https://observablehq.com/d/f522a6762ec0ffa9
 
 ## 13/12/2022
 * Pour certaines tâches de visualisation, il nous fallait le nombre d'individus par pays par an, nous avons donc cherché des données complémentaires -> https://www.kaggle.com/datasets/imdevskp/world-population-19602018. 
