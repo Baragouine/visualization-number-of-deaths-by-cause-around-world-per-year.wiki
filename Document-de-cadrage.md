@@ -33,6 +33,6 @@ Voici trois projets liés au notre:
 * Les moyens de communication mis en place sont: Discord (appel vocal et chat).
 * Nous avons prévu de travailler 1 jour sur 3 de notre temps libre, les deux autres jours nous allons travailler nos deux autres projets.
 * Les rôles de chaque membre du groupe:
-
+* blabla
 
 ## Scan des esquisses finales
