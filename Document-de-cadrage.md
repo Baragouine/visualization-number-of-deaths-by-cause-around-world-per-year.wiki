@@ -30,5 +30,9 @@ Voici trois projets liés au notre:
 * Un troisième projet (de visualisation) qui s'apelle "Visualisations interactives de données de COVID-19" (liens: https://sante-infobase.canada.ca/covid-19/international/), ce projet offre une visualisation sous forme de carte du monde du nombre de cas et de décès et une courbe d'évolution du nombre de cas covid (ou de décès) pour un pays donnée. Ce projet semble intéréssant par rapport au notre car nous souhaitions faire exactement la même visualisation (pour la carte du monde et l'évolution) mais pour des données différentes. Une amélioration de cet outil serait de proposer la possibilité de zoomer car nous avons du mal à survolé avec la souris les petits pays (ex: Comores).
 
 ## Organisation
+* Les moyens de communication mis en place sont: Discord (appel vocal et chat).
+* Nous avons prévu de travailler 1 jour sur 3 de notre temps libre, les deux autres jours nous allons travailler nos deux autres projets.
+* Les rôles de chaque membre du groupe:
+
 
 ## Scan des esquisses finales
