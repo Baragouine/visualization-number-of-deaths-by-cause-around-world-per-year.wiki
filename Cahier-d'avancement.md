@@ -25,6 +25,9 @@
 * Création du cahier d'avancement.
 * Recherche de projets similaires.
 
+## 25/12/2022
+* Premier test de D3 en dehors de observable avec un scatterplot.
+
 ## Prévision:
   - 25/12/2022 au 27/12/2022: Implémentation des prototypes.
   - 03/01/2023 au 16/01/2022: Amélioration de la git hub page et code source D3.
