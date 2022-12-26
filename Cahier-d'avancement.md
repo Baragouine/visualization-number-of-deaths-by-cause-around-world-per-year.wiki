@@ -30,7 +30,7 @@
 * Premier test de D3 en dehors de observable avec un scatterplot.
 
 ## 25/12/2022
-* Implémentation incomplète de la geomap en D3 sous observable.
+* Implémentation incomplète de la geomap en D3 sous observable: https://observablehq.com/d/6a0e106fc3fad662.
 
 ## Prévision:
   - 25/12/2022 au 27/12/2022: Implémentation des prototypes.
