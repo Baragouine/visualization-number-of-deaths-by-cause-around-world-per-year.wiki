@@ -14,7 +14,7 @@ Les tâches possibles:
 
 Nous avons identifié deux sources de données:
 * "Cause of Deaths around the World (Historical Data)" sur kaggle: cette source de données contient les causes de décès dans le monde de 1990 à 2019, ce qui nous permet de répondre à une très grande partie de notre problématique malheureusement nous n'avons pas la taille de la population de chaque pays nous ne pouvons donc directement pas calculer la proportion de mort, aussi nous n'avons les informations que sur les 30 dernières années.
-* "World Population 1960-2018" sur kaggle: cette source de données donne la taille de la population de chaque pays du monde de 1960 à 2017, ce qui complète le dataset précédent, malheureusement les données de l'année 2019 nous manquent.
+* "World Population by Countries Dataset (1960-2021)" sur kaggle: cette source de données donne la taille de la population de chaque pays du monde de 1960 à 2021, ce qui complète le dataset précédent.
 
 Nous allons fusionner ses deux datasets.  
 
