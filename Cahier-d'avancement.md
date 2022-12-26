@@ -20,13 +20,17 @@
 ## 13/12/2022
 * Pour certaines tâches de visualisation, il nous fallait le nombre d'individus par pays par an, nous avons donc cherché des données complémentaires -> https://www.kaggle.com/datasets/imdevskp/world-population-19602018. 
 
-## 19/12/2022 au 24/12/2022
+## 19/12/2022 au 23/12/2022
 * Rédaction du [document de cadrage](https://github.com/Baragouine/projet-dataviz-death/wiki/Document-de-cadrage).
 * Création du cahier d'avancement.
 * Recherche de projets similaires.
 
-## 25/12/2022
+## 24/12/2022
+* Prétraitement des données: Fusion des deux datasets.
 * Premier test de D3 en dehors de observable avec un scatterplot.
+
+## 25/12/2022
+* Implémentation incomplète de la geomap en D3 sous observable.
 
 ## Prévision:
   - 25/12/2022 au 27/12/2022: Implémentation des prototypes.
