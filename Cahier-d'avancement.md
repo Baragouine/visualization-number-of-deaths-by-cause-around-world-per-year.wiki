@@ -32,6 +32,13 @@
 ## 25/12/2022
 * Implémentation incomplète de la geomap en D3 sous observable: https://observablehq.com/d/6a0e106fc3fad662.
 
+## 26/12/2022
+* Avancement de la geomap.
+
+## 27/12/2022
+* Fin de la geomap.
+* Ajout de la geomap dans la github page.
+
 ## Prévision:
   - 25/12/2022 au 27/12/2022: Implémentation des prototypes.
   - 03/01/2023 au 16/01/2022: Amélioration de la git hub page et code source D3.
