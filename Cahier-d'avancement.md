@@ -45,7 +45,7 @@
 * Ajout du line chart associé à la geomap.
 
 ## 02/01/2023
-# Création du scatterplot.
+* Création du scatterplot.
 
 ## Prévision:
   - 25/12/2022 au 27/12/2022: Implémentation des prototypes.
