@@ -50,3 +50,10 @@
 ## 09/01/2023
 * Amélioration du scatterplot.
 
+## 13/01/2023 au 15/01/2023
+* Application des modfifications proposée par le prof:
+> - Utilisation d'un "double slider range" au lieu d'un pour la geomap.
+> - Pour le sélecteur: soit c'est en "normal" (nombre de mort par cause dans l'intervalle de temps), soit en pourcentage, soit en logscale, avant on pouvait combiner pourcentage et logscale.
+> - Finalisation du scatterplot et amélioration du scatterplot.
+> - Ajout de nouvelle visualisation proposée par le prof pour voir les causes les plus mortelles et les tendances.
+
